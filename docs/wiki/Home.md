@@ -31,7 +31,7 @@ ChipWhisperer Studio is a desktop application for [NewAE ChipWhisperer](https://
 
 **Capture traces and watch them live.** Capture single traces, a fixed number or continuously, with fixed, random or counter keys and plaintexts, and export to NumPy, CSV or a ChipWhisperer project. See [Capturing Traces](Capturing-Traces) and [Waveform Viewer](Waveform-Viewer).
 
-**Recover keys with CPA.** In the **Analysis** tab, run a progressive correlation power analysis attack with five AES leakage models and watch every key byte converge. The [Quick Start](Quick-Start) walks through a full attack.
+**Recover keys with CPA.** In the **Analysis** tab, run a progressive correlation power analysis attack with nine leakage models, on the GPU when one is present, and watch every key byte converge. The same tab assesses leakage (TVLA, SNR), conditions traces (alignment, filters) and runs differential fault analysis. See [CPA and leakage analysis](CPA-Analysis); the [Quick Start](Quick-Start) walks through a full attack.
 
 **Find glitches.** In the **Glitch** tab, sweep any glitch parameters, reset the target when it crashes and map successes on a live scatter plot.
 
@@ -69,6 +69,8 @@ ChipWhisperer Studio is a desktop application for [NewAE ChipWhisperer](https://
 - [Target and Programming](Target-and-Programming)
 - [Capturing Traces](Capturing-Traces)
 - [Waveform Viewer](Waveform-Viewer)
+- [CPA and leakage analysis](CPA-Analysis)
+- [Glitching and fault analysis](Glitching)
 - [Protocols and Interfaces](Protocols-and-Interfaces)
 - [Logic Analyser](Logic-Analyser)
 - [Code on the Waveform](Code-on-the-Waveform)
@@ -103,4 +105,4 @@ ChipWhisperer Studio is a desktop application for [NewAE ChipWhisperer](https://
 - Downloads for Windows, macOS and Linux are on the [releases page](https://github.com/keyuraghao/chipwhisperer-studio/releases/latest).
 - What changed in each version is listed in the [CHANGELOG](https://github.com/keyuraghao/chipwhisperer-studio/blob/main/CHANGELOG.md).
 - The source code is at [github.com/keyuraghao/chipwhisperer-studio](https://github.com/keyuraghao/chipwhisperer-studio).
-- ChipWhisperer Studio is licensed under the [Apache License 2.0](https://github.com/keyuraghao/chipwhisperer-studio/blob/main/LICENSE), the same license as ChipWhisperer. Third-party components are listed in [NOTICE](https://github.com/keyuraghao/chipwhisperer-studio/blob/main/NOTICE). Compilers that Studio downloads for you are covered by their own licenses.
+- ChipWhisperer Studio is licensed under the [Apache License 2.0](https://github.com/keyuraghao/chipwhisperer-studio/blob/main/LICENSE), the same license as ChipWhisperer. Third-party components are listed in [NOTICE](https://github.com/keyuraghao/chipwhisperer-studio/blob/main/NOTICE). Compilers that Studio downloads for you are covered by their own licences.
